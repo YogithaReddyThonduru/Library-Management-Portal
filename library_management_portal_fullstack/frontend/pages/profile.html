@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   My Profile | Digital Library Portal
+  </title>
+  <link href="../css/profile.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="logo">
+    <i class="fa-solid fa-book-open">
+    </i>
+    <span>
+     Digital Library
+    </span>
+   </div>
+   <ul>
+    <li onclick="window.location='user_dashboard.html'">
+     Dashboard
+    </li>
+    <li onclick="window.location='wishlist.html'">
+     ❤️ Wishlist
+    </li>
+    <li id="themeBtn">
+     🌙
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= PROFILE ================= -->
+  <div class="profile-container">
+   <div class="profile-card">
+    <!-- ================= LEFT SECTION ================= -->
+    <div class="profile-left">
+     <div class="profile-image">
+      <img alt="Profile" id="profileImage" src="../images/default-avatar.svg"/>
+      <label for="uploadImage">
+       <i class="fa-solid fa-camera">
+       </i>
+      </label>
+      <input accept="image/*" hidden="" id="uploadImage" type="file"/>
+     </div>
+     <div class="profile-details">
+      <h2>
+       My Profile
+      </h2>
+      <div class="input-group">
+       <label>
+        Full Name
+       </label>
+       <input id="name" readonly="readonly" type="text" value="Rahul Sharma"/>
+      </div>
+      <div class="input-group">
+       <label>
+        Email
+       </label>
+       <input id="email" readonly="readonly" type="email" value="rahul@gmail.com"/>
+      </div>
+      <div class="input-group">
+       <label>
+        Phone Number
+       </label>
+       <input id="phone" readonly="readonly" type="text" value="9876543210"/>
+      </div>
+      <div class="input-group">
+       <label>
+        Library Card ID
+       </label>
+       <input readonly="" type="text" value="LIB1001"/>
+      </div>
+      <div class="input-group">
+       <label>
+        Department
+       </label>
+       <input id="department" readonly="readonly" type="text" value="Computer Science"/>
+      </div>
+      <div class="button-group">
+       <button id="editBtn">
+        <i class="fa-solid fa-pen">
+        </i>
+        Edit
+       </button>
+       <button id="saveBtn">
+        <i class="fa-solid fa-floppy-disk">
+        </i>
+        Save
+       </button>
+      </div>
+     </div>
+    </div>
+    <!-- ================= RIGHT SECTION ================= -->
+    <div class="profile-summary">
+     <h3>
+      Library Summary
+     </h3>
+     <div class="summary-item">
+      <span>
+       Total Books Borrowed
+      </span>
+      <strong id="totalBooksBorrowed">
+       12
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Currently Borrowed
+      </span>
+      <strong id="currentlyBorrowed">
+       2
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Borrow Limit Left
+      </span>
+      <strong id="borrowLimit">
+       3 / 5
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Pending Fine
+      </span>
+      <strong id="pendingFine" style="color:#16a34a;">
+       ₹0
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Member Since
+      </span>
+      <strong id="memberSinceSummary">
+       July 2024
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Account Status
+      </span>
+      <strong id="accountStatus" style="color:#16a34a;">
+       Active
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Last Login
+      </span>
+      <strong id="lastLogin">
+       Today
+      </strong>
+     </div>
+     <!-- ================= RECENT ACTIVITY ================= -->
+     <div class="recent-activity">
+      <h3>
+       Recent Activity
+      </h3>
+      <div id="profileActivities">
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/profile.js">
+  </script>
+ </body>
+</html>

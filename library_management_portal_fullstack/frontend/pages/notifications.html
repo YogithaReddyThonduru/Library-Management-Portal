@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Notifications | Digital Library Portal
+  </title>
+  <link href="../css/notifications.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="nav-left">
+    <a class="back-btn" href="user_dashboard.html">
+     <i class="fa-solid fa-arrow-left">
+     </i>
+    </a>
+    <div class="logo">
+     <i class="fa-solid fa-book-open">
+     </i>
+     <span>
+      Notifications
+     </span>
+    </div>
+   </div>
+   <ul>
+    <li class="active">
+     Notifications
+    </li>
+    <li id="themeBtn">
+     <i class="fa-solid fa-moon">
+     </i>
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= PAGE ================= -->
+  <div class="notification-container">
+   <h1>
+    Notifications
+   </h1>
+   <button id="clearNotifications" type="button">
+    Clear notifications
+   </button>
+   <p class="subtitle">
+    Stay updated with your borrow requests, return requests, due dates and fines.
+   </p>
+   <div class="notification-list" id="notificationList">
+   </div>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/notifications.js">
+  </script>
+ </body>
+</html>

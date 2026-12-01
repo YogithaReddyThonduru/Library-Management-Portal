@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Digital Library Portal | Login
+  </title>
+  <link href="../css/login.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="overlay">
+   <!-- ================= PAGE TITLE ================= -->
+   <div class="page-title">
+    <div class="logo-circle">
+     <i class="fa-solid fa-book-open">
+     </i>
+    </div>
+    <h1>
+     Digital Library Portal
+    </h1>
+    <p>
+     Discover &bull; Borrow &bull; Learn Anytime
+    </p>
+   </div>
+   <!-- ================= LOGIN CARD ================= -->
+   <div class="login-container">
+    <div class="login-box">
+     <h2>
+      Welcome Back
+     </h2>
+     <p class="login-subtitle">
+      Sign in to continue your learning journey
+     </p>
+     <form id="loginForm">
+      <!-- EMAIL -->
+      <div class="input-group">
+       <i class="fa-solid fa-envelope">
+       </i>
+       <input id="email" placeholder="Email Address" required="" type="email"/>
+      </div>
+      <!-- PASSWORD -->
+      <div class="input-group">
+       <i class="fa-solid fa-lock">
+       </i>
+       <input id="password" placeholder="Password" required="" type="password"/>
+       <i class="fa-solid fa-eye" id="togglePassword">
+       </i>
+      </div>
+      <!-- OPTIONS -->
+      <div class="options">
+       <label>
+        <input type="checkbox"/>
+        Remember Me
+       </label>
+       <a href="#">
+        Forgot Password?
+       </a>
+      </div>
+      <!-- LOGIN BUTTON -->
+      <button class="login-btn" type="submit">
+       Login
+      </button>
+      <!-- DIVIDER -->
+      <div class="divider">
+       <span>
+        OR
+       </span>
+      </div>
+      <!-- GOOGLE SIGN IN -->
+      <button class="google-btn" type="button">
+       <i aria-hidden="true" class="fa-brands fa-google">
+       </i>
+       Continue with Google
+      </button>
+      <!-- SIGN UP -->
+      <p class="signup-text">
+       Don't have an account?
+       <a href="signup.html">
+        Create Account
+       </a>
+      </p>
+     </form>
+    </div>
+   </div>
+   <!-- ================= FOOTER ================= -->
+   <footer>
+    &copy; 2026 Digital Library Portal | All Rights Reserved
+   </footer>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/login.js">
+  </script>
+ </body>
+</html>

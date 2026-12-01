@@ -1,0 +1,752 @@
+/*====================================================
+                    GOOGLE FONT
+====================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*====================================================
+                    RESET
+====================================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:#eef3fb;
+
+    color:#333;
+
+    overflow-x:hidden;
+
+}
+
+/*====================================================
+                    NAVBAR
+====================================================*/
+
+nav{
+
+    width:100%;
+
+    height:75px;
+
+    background:#4f46e5;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:white;
+
+    font-size:25px;
+
+    font-weight:700;
+
+}
+
+.logo i{
+
+    font-size:28px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    align-items:center;
+
+    list-style:none;
+
+    gap:28px;
+
+}
+
+nav ul li{
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+nav ul li:hover{
+
+    color:#ffd54f;
+
+}
+
+/*====================================================
+                PROFILE CONTAINER
+====================================================*/
+
+.profile-container{
+
+    width:98%;
+
+    max-width:1700px;
+
+    margin:35px auto;
+
+}
+
+.profile-card{
+
+    display:grid;
+
+    grid-template-columns:65% 35%;
+
+    gap:35px;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:40px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+/*====================================================
+                LEFT SECTION
+====================================================*/
+
+.profile-left{
+
+    display:flex;
+
+    gap:35px;
+
+    align-items:flex-start;
+
+}
+
+/*====================================================
+                PROFILE IMAGE
+====================================================*/
+
+.profile-image{
+
+    width:220px;
+
+    position:relative;
+
+    text-align:center;
+
+}
+
+.profile-image img{
+
+    width:190px;
+
+    height:190px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid #4f46e5;
+
+    box-shadow:0 15px 35px rgba(79,70,229,.25);
+
+}
+
+.profile-image label{
+
+    position:absolute;
+
+    bottom:15px;
+
+    right:15px;
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:50%;
+
+    background:#4f46e5;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.profile-image label:hover{
+
+    background:#4338ca;
+
+    transform:scale(1.08);
+
+}
+
+/*====================================================
+                PROFILE DETAILS
+====================================================*/
+
+.profile-details{
+
+    flex:1;
+
+}
+
+.profile-details h2{
+
+    font-size:34px;
+
+    margin-bottom:30px;
+
+    color:#222;
+
+}
+
+/*====================================================
+                INPUT GROUP
+====================================================*/
+
+.input-group{
+
+    margin-bottom:18px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#555;
+
+    margin-bottom:8px;
+
+}
+
+.input-group input{
+
+    width:80%;
+
+    padding:13px 16px;
+
+    border:2px solid #e5e7eb;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    background:#fafafa;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus{
+
+    outline:none;
+
+    border-color:#4f46e5;
+
+    background:white;
+
+}
+
+.input-group input[readonly]{
+
+    background:#f3f4f6;
+
+    cursor:not-allowed;
+
+    color:#666;
+
+}
+
+/*====================================================
+                BUTTONS
+====================================================*/
+
+.button-group{
+
+    display:flex;
+
+    width:80%;
+
+    gap:15px;
+
+    margin-top:28px;
+
+}
+
+#editBtn,
+#saveBtn{
+
+    flex:1;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#editBtn{
+
+    background:#f59e0b;
+
+    color:white;
+
+}
+
+#editBtn:hover{
+
+    background:#d97706;
+
+}
+
+#saveBtn{
+
+    background:#4f46e5;
+
+    color:white;
+
+}
+
+#saveBtn:hover{
+
+    background:#4338ca;
+
+}/*====================================================
+                LIBRARY SUMMARY
+====================================================*/
+
+.profile-summary{
+
+    background:#f8f9ff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    border-left:5px solid #4f46e5;
+
+    height:fit-content;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.profile-summary h3{
+
+    color:#4f46e5;
+
+    font-size:24px;
+
+    margin-bottom:22px;
+
+}
+
+.summary-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.summary-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.summary-item span{
+
+    color:#555;
+
+    font-size:15px;
+
+}
+
+.summary-item strong{
+
+    color:#222;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+/*====================================================
+                RECENT ACTIVITY
+====================================================*/
+
+.recent-activity{
+
+    margin-top:35px;
+
+}
+
+.recent-activity h3{
+
+    color:#4f46e5;
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+.activity-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:14px 16px;
+
+    margin-bottom:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.activity-item:hover{
+
+    transform:translateX(6px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.activity-item i{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:#eef2ff;
+
+    color:#4f46e5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+}
+
+.activity-item span{
+
+    color:#444;
+
+    font-size:15px;
+
+    line-height:1.5;
+
+}
+
+/*====================================================
+                HOVER EFFECTS
+====================================================*/
+
+.profile-card{
+
+    transition:.35s;
+
+}
+
+.profile-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.profile-image img{
+
+    transition:.35s;
+
+}
+
+.profile-image img:hover{
+
+    transform:scale(1.04);
+
+}
+
+.input-group input:hover{
+
+    border-color:#c7d2fe;
+
+}
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/*====================================================
+                CUSTOM SCROLLBAR
+====================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#4338ca;
+
+}
+
+/*====================================================
+                RESPONSIVE DESIGN
+====================================================*/
+
+@media(max-width:1100px){
+
+    .profile-card{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .profile-left{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .profile-details{
+
+        width:100%;
+
+    }
+
+    .input-group input{
+
+        width:100%;
+
+    }
+
+    .button-group{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:15px 20px;
+
+        gap:15px;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    .profile-container{
+
+        width:95%;
+
+    }
+
+    .profile-card{
+
+        padding:25px;
+
+    }
+
+    .profile-image img{
+
+        width:150px;
+
+        height:150px;
+
+    }
+
+    .profile-details h2{
+
+        text-align:center;
+
+        font-size:28px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+    #editBtn,
+    #saveBtn{
+
+        width:100%;
+
+    }
+
+}
+
+/*====================================================
+                FINAL POLISH
+====================================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+*{
+
+    transition:
+        background-color .25s,
+        color .25s,
+        border-color .25s,
+        box-shadow .25s;
+
+}
+
+.logo i{
+
+    color:white;
+
+}
+
+.profile-summary,
+.profile-card{
+
+    border:1px solid rgba(79,70,229,.08);
+
+}

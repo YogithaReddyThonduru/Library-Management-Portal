@@ -1,0 +1,1 @@
+The supplied HTML uses Font Awesome icons from its CDN stylesheet links. No separate icons folder was uploaded, so the project does not require local icon files. An internet connection is needed to load the CDN icons.

@@ -1,0 +1,503 @@
+/*====================================================
+                    GOOGLE FONT
+====================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*====================================================
+                    RESET
+====================================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:#eef3fb;
+
+    color:#333;
+
+    overflow-x:hidden;
+
+}
+
+/*====================================================
+                    NAVBAR
+====================================================*/
+
+nav{
+
+    width:100%;
+
+    height:75px;
+
+    background:#4f46e5;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:white;
+
+    font-size:25px;
+
+    font-weight:700;
+
+}
+
+.logo i{
+
+    font-size:28px;
+
+}
+
+nav ul{
+
+    list-style:none;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+nav ul li{
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+nav ul li:hover{
+
+    color:#ffd54f;
+
+}
+
+.active{
+
+    border-bottom:3px solid white;
+
+    padding-bottom:5px;
+
+    font-weight:600;
+
+}
+
+/*====================================================
+                MAIN CONTAINER
+====================================================*/
+
+.container{
+
+    width:97%;
+
+    max-width:1700px;
+
+    margin:35px auto;
+
+}
+
+.container h1{
+
+    color:#4f46e5;
+
+    margin-bottom:30px;
+
+    font-size:34px;
+
+}
+
+/*====================================================
+                WISHLIST GRID
+====================================================*/
+
+.wishlist-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+
+    gap:28px;
+
+}
+
+/*====================================================
+                BOOK CARD
+====================================================*/
+
+.book-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:24px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    border-top:5px solid #4f46e5;
+
+    transition:.35s;
+
+}
+
+.book-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+/*====================================================
+                BOOK HEADER
+====================================================*/
+
+.book-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.book-header h3{
+
+    color:#4f46e5;
+
+    font-size:22px;
+
+}
+
+.available{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+}
+
+/*====================================================
+                BOOK DETAILS
+====================================================*/
+
+.book-card p{
+
+    margin:10px 0;
+
+    color:#555;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+.book-card strong{
+
+    color:#222;
+
+}/*====================================================
+                BUTTON GROUP
+====================================================*/
+
+.button-group{
+
+    display:flex;
+
+    gap:14px;
+
+    margin-top:22px;
+
+}
+
+.borrow,
+.remove{
+
+    flex:1;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.borrow{
+
+    background:#4f46e5;
+
+    color:white;
+
+}
+
+.borrow:hover{
+
+    background:#4338ca;
+
+    transform:translateY(-2px);
+
+}
+
+.remove{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+.remove:hover{
+
+    background:#dc2626;
+
+    transform:translateY(-2px);
+
+}
+
+/*====================================================
+                CARD ANIMATION
+====================================================*/
+
+.book-card{
+
+    transition:.35s;
+
+}
+
+.book-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+.book-header h3{
+
+    transition:.3s;
+
+}
+
+.book-card:hover .book-header h3{
+
+    color:#4338ca;
+
+}
+
+/*====================================================
+                CUSTOM SCROLLBAR
+====================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4f46e5;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#4338ca;
+
+}
+
+/*====================================================
+                RESPONSIVE
+====================================================*/
+
+@media (max-width:1100px){
+
+    .wishlist-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:15px 20px;
+
+        gap:15px;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    .container{
+
+        width:95%;
+
+    }
+
+    .wishlist-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .book-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:10px;
+
+    }
+
+}
+
+@media (max-width:600px){
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+    .borrow,
+    .remove{
+
+        width:100%;
+
+    }
+
+}
+
+/*====================================================
+                FINAL POLISH
+====================================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+*{
+
+    transition:
+        background-color .25s,
+        color .25s,
+        border-color .25s,
+        box-shadow .25s;
+
+}
+
+.logo i{
+
+    color:white;
+
+}
+
+.book-card{
+
+    border:1px solid rgba(79,70,229,.08);
+
+}
+
+.book-card strong{
+
+    color:#222;
+
+}
+
+.container h1{
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}

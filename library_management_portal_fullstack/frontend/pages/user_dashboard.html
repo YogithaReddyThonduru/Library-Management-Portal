@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   User Dashboard | Digital Library Portal
+  </title>
+  <link href="../css/user_dashboard.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="nav-left">
+    <a class="back-btn" href="javascript:history.back()">
+     <i class="fa-solid fa-arrow-left">
+     </i>
+    </a>
+    <div class="logo">
+     <i class="fa-solid fa-book-open">
+     </i>
+     <span>
+      Digital Library User Dashboard
+     </span>
+    </div>
+   </div>
+   <ul>
+    <li class="active">
+     Dashboard
+    </li>
+    <li onclick="window.location='wishlist.html'" title="Wishlist">
+     <i class="fa-solid fa-heart">
+     </i>
+    </li>
+    <li onclick="window.location='notifications.html'" title="Notifications">
+     <i class="fa-solid fa-bell">
+     </i>
+    </li>
+    <li id="themeBtn">
+     <i class="fa-solid fa-moon">
+     </i>
+    </li>
+    <li onclick="window.location='profile.html'">
+     <i class="fa-solid fa-user">
+     </i>
+     Profile
+    </li>
+    <li id="logoutBtn">
+     Logout
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= WELCOME ================= -->
+  <div class="welcome-banner">
+   <h2 id="welcomeHeading">
+    Welcome Back 👋
+   </h2>
+   <p>
+    Browse thousands of books, request books online, and collect them directly from the library without waiting.
+   </p>
+  </div>
+  <!-- ================= TOP SECTION ================= -->
+  <div class="dashboard-top">
+   <!-- ================= PROFILE ================= -->
+   <div class="profile-area">
+    <div class="profile-card">
+     <img alt="Profile" id="profileImage" src="../images/default-avatar.svg"/>
+     <div class="profile-details">
+      <h2 id="profileName">
+       Library Member
+      </h2>
+      <p>
+       Library Card :
+       <span id="libraryCard">
+        &mdash;
+       </span>
+      </p>
+      <p>
+       Email :
+       <span id="profileEmail">
+        &mdash;
+       </span>
+      </p>
+      <p>
+       Phone :
+       <span id="profilePhone">
+        &mdash;
+       </span>
+      </p>
+      <p>
+       Department :
+       <span id="profileDepartment">
+        &mdash;
+       </span>
+      </p>
+      <p>
+       Member Since :
+       <span id="memberSince">
+        &mdash;
+       </span>
+      </p>
+      <button class="history-btn" onclick="window.location='borrow_history.html'">
+       <i class="fa-solid fa-clock-rotate-left">
+       </i>
+       View Borrow History
+      </button>
+     </div>
+    </div>
+    <!-- ================= QUICK STATS ================= -->
+    <div class="profile-stats">
+     <div class="mini-card">
+      <h3 id="activeLoanCount">
+       0
+      </h3>
+      <p>
+       Currently Borrowed
+      </p>
+     </div>
+     <div class="mini-card">
+      <h3 id="totalBorrowedCount">
+       0
+      </h3>
+      <p>
+       Total Borrowed
+      </p>
+     </div>
+     <div class="mini-card">
+      <h3 id="wishlistCount">
+       0
+      </h3>
+      <p>
+       Wishlist
+      </p>
+     </div>
+     <div class="mini-card">
+      <h3 id="fineAmount">
+       0
+      </h3>
+      <p>
+       Pending Fine
+      </p>
+     </div>
+    </div>
+   </div>
+   <!-- ================= CURRENTLY BORROWED BOOKS ================= -->
+   <div class="history-panel">
+    <h2>
+     Currently Borrowed Books
+    </h2>
+    <div id="activeLoans">
+    </div>
+   </div>
+  </div>
+  <!-- ================= SEARCH ================= -->
+  <div class="search-filter-section">
+   <div class="search-box">
+    <input id="searchBook" placeholder="Search books by title, author or ISBN..." type="text"/>
+    <button>
+     <i class="fa-solid fa-magnifying-glass">
+     </i>
+    </button>
+   </div>
+   <div class="filter-box">
+    <select id="categoryFilter">
+     <option value="All Categories">
+      All Categories
+     </option>
+     <option value="Programming">
+      Programming
+     </option>
+     <option value="DBMS">
+      Database / DBMS
+     </option>
+     <option value="Software Engineering">
+      Software Engineering
+     </option>
+     <option value="Artificial Intelligence">
+      Artificial Intelligence
+     </option>
+     <option value="Algorithms">
+      Algorithms
+     </option>
+     <option value="Networking">
+      Networking
+     </option>
+     <option value="Operating Systems">
+      Operating Systems
+     </option>
+     <option value="Self Help">
+      Self Help
+     </option>
+     <option value="Fiction">
+      Fiction
+     </option>
+    </select>
+   </div>
+  </div>
+  <!-- ================= LIBRARY BOOKS ================= -->
+  <div class="books-container" id="booksContainer">
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/user_dashboard.js">
+  </script>
+ </body>
+</html>

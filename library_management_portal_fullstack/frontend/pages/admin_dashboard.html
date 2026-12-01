@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Admin Dashboard | Digital Library Portal
+  </title>
+  <link href="../css/admin_dashboard.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="nav-left">
+    <a class="back-btn" href="landing.html">
+     <i class="fa-solid fa-arrow-left">
+     </i>
+    </a>
+    <div class="logo">
+     <i class="fa-solid fa-book-open">
+     </i>
+     <span>
+      Digital Library Admin
+     </span>
+    </div>
+   </div>
+   <ul>
+    <li class="active">
+     Dashboard
+    </li>
+    <li id="themeBtn">
+     <i class="fa-solid fa-moon">
+     </i>
+    </li>
+    <li id="logoutBtn">
+     Logout
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= DASHBOARD ================= -->
+  <div class="dashboard-container">
+   <h1>
+    Admin Dashboard
+   </h1>
+   <!-- ================= STATISTICS ================= -->
+   <div class="stats-container">
+    <div class="stat-card">
+     <i class="fa-solid fa-users">
+     </i>
+     <h2 id="totalUsers">
+      0
+     </h2>
+     <p>
+      Total Users
+     </p>
+    </div>
+    <div class="stat-card">
+     <i class="fa-solid fa-book">
+     </i>
+     <h2 id="totalBooks">
+      0
+     </h2>
+     <p>
+      Total Books
+     </p>
+    </div>
+    <div class="stat-card">
+     <i class="fa-solid fa-book-open-reader">
+     </i>
+     <h2 id="booksIssued">
+      0
+     </h2>
+     <p>
+      Books Issued
+     </p>
+    </div>
+    <div class="stat-card">
+     <i class="fa-solid fa-clock">
+     </i>
+     <h2 id="pendingRequests">
+      0
+     </h2>
+     <p>
+      Pending Requests
+     </p>
+    </div>
+   </div>
+   <!-- ================= MANAGE BOOKS ================= -->
+   <div class="admin-section">
+    <div class="section-header">
+     <h2>
+      Manage Books
+     </h2>
+     <button id="addBookBtn">
+      <i class="fa-solid fa-plus">
+      </i>
+      Add Book
+     </button>
+    </div>
+    <table>
+     <thead>
+      <tr>
+       <th>
+        Book Name
+       </th>
+       <th>
+        Author
+       </th>
+       <th>
+        Category
+       </th>
+       <th>
+        Total Copies
+       </th>
+       <th>
+        Available
+       </th>
+       <th>
+        Action
+       </th>
+      </tr>
+     </thead>
+     <tbody id="bookRows">
+     </tbody>
+    </table>
+   </div>
+   <!-- ================= BORROW REQUESTS ================= -->
+   <div class="admin-section">
+    <div class="section-header">
+     <h2>
+      Borrow Requests
+     </h2>
+    </div>
+    <table>
+     <thead>
+      <tr>
+       <th>
+        User
+       </th>
+       <th>
+        Book
+       </th>
+       <th>
+        Category
+       </th>
+       <th>
+        Request Date
+       </th>
+       <th>
+        Status
+       </th>
+       <th>
+        Action
+       </th>
+      </tr>
+     </thead>
+     <tbody id="borrowRequestRows">
+     </tbody>
+    </table>
+   </div>
+   <!-- ================= RETURN REQUESTS ================= -->
+   <div class="admin-section">
+    <div class="section-header">
+     <h2>
+      Return Requests
+     </h2>
+    </div>
+    <table>
+     <thead>
+      <tr>
+       <th>
+        User
+       </th>
+       <th>
+        Book
+       </th>
+       <th>
+        Request Date
+       </th>
+       <th>
+        Due Date
+       </th>
+       <th>
+        Fine
+       </th>
+       <th>
+        Status
+       </th>
+       <th>
+        Action
+       </th>
+      </tr>
+     </thead>
+     <tbody id="returnRequestRows">
+     </tbody>
+    </table>
+   </div>
+   <!-- ================= BORROW HISTORY ================= -->
+   <div class="admin-section">
+    <div class="section-header">
+     <h2>
+      Borrow History
+     </h2>
+    </div>
+    <table>
+     <thead>
+      <tr>
+       <th>
+        User
+       </th>
+       <th>
+        Book
+       </th>
+       <th>
+        Category
+       </th>
+       <th>
+        Borrow Date
+       </th>
+       <th>
+        Return Date
+       </th>
+       <th>
+        Status
+       </th>
+      </tr>
+     </thead>
+     <tbody id="adminHistoryRows">
+     </tbody>
+    </table>
+   </div>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/admin_dashboard.js">
+  </script>
+ </body>
+</html>

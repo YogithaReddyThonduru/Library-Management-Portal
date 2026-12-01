@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   User Profile | Digital Library Portal
+  </title>
+  <link href="../css/profile2.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="logo">
+    <i class="fa-solid fa-book-open">
+    </i>
+    <span>
+     Digital Library
+    </span>
+   </div>
+   <ul>
+    <li onclick="history.back()">
+     <i class="fa-solid fa-arrow-left">
+     </i>
+     Back
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= PROFILE ================= -->
+  <div class="profile-container">
+   <div class="profile-card">
+    <!-- ================= LEFT SECTION ================= -->
+    <div class="profile-left">
+     <div class="profile-image">
+      <img alt="Profile Picture" id="viewUserImage" src="../images/default-avatar.svg"/>
+     </div>
+     <div class="profile-details">
+      <h2 id="viewUserName">
+       Rahul Sharma
+      </h2>
+      <div class="detail-row">
+       <span>
+        Full Name
+       </span>
+       <strong id="viewUserNameValue">
+        Rahul Sharma
+       </strong>
+      </div>
+      <div class="detail-row">
+       <span>
+        Email Address
+       </span>
+       <strong id="viewUserEmail">
+        rahul@gmail.com
+       </strong>
+      </div>
+      <div class="detail-row">
+       <span>
+        Phone Number
+       </span>
+       <strong id="viewUserPhone">
+        9876543210
+       </strong>
+      </div>
+      <div class="detail-row">
+       <span>
+        Library Card ID
+       </span>
+       <strong id="viewUserCard">
+        LIB1001
+       </strong>
+      </div>
+      <div class="detail-row">
+       <span>
+        Department
+       </span>
+       <strong id="viewUserDepartment">
+        Computer Science
+       </strong>
+      </div>
+      <div class="detail-row">
+       <span>
+        Member Since
+       </span>
+       <strong id="viewUserSince">
+        July 2024
+       </strong>
+      </div>
+     </div>
+    </div>
+    <!-- ================= RIGHT SECTION ================= -->
+    <div class="profile-summary">
+     <h3>
+      Library Summary
+     </h3>
+     <div class="summary-item">
+      <span>
+       Total Books Borrowed
+      </span>
+      <strong id="viewTotalBorrowed">
+       12
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Currently Borrowed
+      </span>
+      <strong id="viewCurrentlyBorrowed">
+       2
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Books Available to Borrow
+      </span>
+      <strong id="viewBorrowLimit">
+       3 / 5
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Pending Fine
+      </span>
+      <strong id="viewFine" style="color:#dc2626;">
+       ₹30
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Last Borrowed Book
+      </span>
+      <strong id="viewLastBorrowed">
+       Clean Code
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Last Login
+      </span>
+      <strong id="viewLastLogin">
+       Today
+      </strong>
+     </div>
+     <div class="summary-item">
+      <span>
+       Account Status
+      </span>
+      <strong id="viewAccountStatus" style="color:#16a34a;">
+       Active
+      </strong>
+     </div>
+     <!-- ================= RECENT ACTIVITY ================= -->
+     <div class="recent-activity">
+      <h3>
+       Recent Activity
+      </h3>
+      <div id="viewActivities">
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/profile2.js">
+  </script>
+ </body>
+</html>

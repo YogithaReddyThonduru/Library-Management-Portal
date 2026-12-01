@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Borrow History | Digital Library Portal
+  </title>
+  <link href="../css/borrow_history.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet"/>
+  <link href="../css/integration.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+   <div class="nav-left">
+    <a class="back-btn" href="user_dashboard.html">
+     <i class="fa-solid fa-arrow-left">
+     </i>
+    </a>
+    <div class="logo">
+     <i class="fa-solid fa-book-open">
+     </i>
+     <span>
+      Borrow History
+     </span>
+    </div>
+   </div>
+   <ul>
+    <li class="active">
+     Borrow History
+    </li>
+    <li id="themeBtn">
+     <i class="fa-solid fa-moon">
+     </i>
+    </li>
+   </ul>
+  </nav>
+  <!-- ================= CONTAINER ================= -->
+  <div class="history-container">
+   <h1>
+    Borrow History
+   </h1>
+   <div class="history-table">
+    <table>
+     <thead>
+      <tr>
+       <th>
+        User
+       </th>
+       <th>
+        Book
+       </th>
+       <th>
+        Category
+       </th>
+       <th>
+        Borrow Date
+       </th>
+       <th>
+        Return Date
+       </th>
+       <th>
+        Fine
+       </th>
+       <th>
+        Status
+       </th>
+      </tr>
+     </thead>
+     <tbody id="historyRows">
+     </tbody>
+    </table>
+   </div>
+  </div>
+  <script src="../js/api.js">
+  </script>
+  <script src="../js/borrow_history.js">
+  </script>
+ </body>
+</html>
